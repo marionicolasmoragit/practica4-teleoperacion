@@ -33,7 +33,7 @@ source install/setup.bash        # en cada terminal nueva
    * USB: `chmod 777 /dev/ttyACM0`
    * Ethernet: red en «solo enlace local»; la primera vez, emparejar con
      `/teleoperacion/phantom/Touch_Setup`
-2. Calibrar (una vez; se guarda en `Practica4/omni_axes.yaml`, fuera del contenedor):
+2. Calibrar (una vez; se guarda en `config/omni_axes.yaml`, dentro de este paquete):
    tres movimientos (delante, izquierda, arriba) y un giro del lápiz sobre sí mismo.
    ```bash
    ros2 run sensable_phantom sensable_phantom        # terminal A

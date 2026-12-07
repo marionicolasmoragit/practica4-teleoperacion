@@ -6,6 +6,11 @@ import numpy as np
 from ament_index_python.packages import get_package_share_directory
 from geometry_msgs.msg import PoseStamped
 
+# Calibración de ejes del Omni: la escribe calibrate_omni y la lee operator.launch.py
+_WS = '/alumno/Phantom/Practica4'
+AXES_FILE = (_WS + '/src/kinova_teleop/config/omni_axes.yaml' if os.path.isdir(_WS)
+             else os.path.expanduser('~/omni_axes.yaml'))
+
 ARM_JOINTS = [f'joint_{i}' for i in range(1, 8)]
 HOME = [0.0, 0.26, 3.14, -2.27, 0.0, 0.96, 1.57]
 

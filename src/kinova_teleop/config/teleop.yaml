@@ -5,7 +5,7 @@ omni_operator_node:
     rot_scale: 1.0      # giro del extremo por giro del lápiz
     pen_axis: [0.0, 0.0, 0.0]  # dirección de la punta en ejes del lápiz (calibrate_omni)
     # filas = delante, izquierda, arriba del robot expresadas en ejes del Omni
-    # (se sobrescribe con Practica4/omni_axes.yaml tras ejecutar calibrate_omni)
+    # (se sobrescribe con config/omni_axes.yaml tras ejecutar calibrate_omni)
     axis_matrix: [0.0, 0.0, -1.0,  -1.0, 0.0, 0.0,  0.0, 1.0, 0.0]
     force_gain: 0.08    # N en el Omni por N en el robot
     weight_gain: 1.0    # N en el Omni por N de peso del objeto cogido (pinza cerrada)

@@ -8,8 +8,3 @@ __pycache__/
 
 # Registro del driver del Omni
 cisstLog.txt
-
-# Solo en local: enunciado (del profesor), notas y calibración errónea
-*.pdf
-transpaso.md
-*.mala

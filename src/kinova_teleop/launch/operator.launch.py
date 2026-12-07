@@ -7,7 +7,7 @@ from launch.actions import DeclareLaunchArgument, OpaqueFunction
 from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
 
-from kinova_teleop.common import robot_description
+from kinova_teleop.common import AXES_FILE, robot_description
 
 
 def setup(context):
@@ -51,7 +51,5 @@ def generate_launch_description():
                               description='JSON opcional de sawSensablePhantom'),
         DeclareLaunchArgument('gui', default_value='true'),
         DeclareLaunchArgument('rviz', default_value='true'),
-        DeclareLaunchArgument('axes_file', default_value=(
-            '/alumno/Phantom/Practica4/omni_axes.yaml'
-            if os.path.isdir('/alumno/Phantom/Practica4') else '~/omni_axes.yaml')),
+        DeclareLaunchArgument('axes_file', default_value=AXES_FILE),
         OpaqueFunction(function=setup)])

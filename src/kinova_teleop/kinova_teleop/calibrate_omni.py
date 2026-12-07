@@ -4,17 +4,14 @@ Cada paso se comprueba al soltar el botón: el movimiento debe seguir claramente
 del Omni (menos de 30 grados de desviación) y no repetir uno ya usado; si no, se repite.
 El resultado se redondea a ejes exactos, así que unos grados de error no afectan.
 """
-import os
-
 import numpy as np
 import rclpy
 from geometry_msgs.msg import PoseStamped
 from sensor_msgs.msg import Joy
 
+from .common import AXES_FILE
 from .core import q_conj, q_mul, q_norm, q_to_rotvec
 
-DEFAULT_OUT = ('/alumno/Phantom/Practica4/omni_axes.yaml' if os.path.isdir('/alumno/Phantom/Practica4')
-               else os.path.expanduser('~/omni_axes.yaml'))
 STEPS = ['DELANTE (alejándolo de ti)', 'a la IZQUIERDA', 'hacia ARRIBA']
 NAMES = 'XYZ'
 MAX_ANGLE = 30.0
@@ -46,7 +43,7 @@ def main():
     rclpy.init()
     node = rclpy.create_node('calibrate_omni')
     ns = node.declare_parameter('omni_ns', '/arm').value
-    out = node.declare_parameter('output', DEFAULT_OUT).value
+    out = node.declare_parameter('output', AXES_FILE).value
     pose, start, moves, twist = [None], [None], [], []
     homed = [None]
 
