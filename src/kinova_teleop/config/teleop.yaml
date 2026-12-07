@@ -1,0 +1,22 @@
+omni_operator_node:
+  ros__parameters:
+    omni_ns: /arm
+    scale: 2.5          # metros del robot por metro del lápiz
+    rot_scale: 1.0      # giro del extremo por giro del lápiz
+    pen_axis: [0.0, 0.0, 0.0]  # dirección de la punta en ejes del lápiz (calibrate_omni)
+    # filas = delante, izquierda, arriba del robot expresadas en ejes del Omni
+    # (se sobrescribe con Practica4/omni_axes.yaml tras ejecutar calibrate_omni)
+    axis_matrix: [0.0, 0.0, -1.0,  -1.0, 0.0, 0.0,  0.0, 1.0, 0.0]
+    force_gain: 0.08    # N en el Omni por N en el robot
+    weight_gain: 1.0    # N en el Omni por N de peso del objeto cogido (pinza cerrada)
+    force_max: 2.5      # saturación [N]
+    leash: 0.12         # separación máxima consigna-robot [m]
+    z_min: 0.08         # altura mínima del extremo [m]
+    r_max: 0.85
+    compensate_delay: true
+
+delay_channel:
+  ros__parameters:
+    delay_ms: 0.0       # por sentido
+    jitter_ms: 0.0
+    loss_percent: 0.0

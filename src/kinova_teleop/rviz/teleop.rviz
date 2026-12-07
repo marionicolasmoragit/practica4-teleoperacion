@@ -1,0 +1,43 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Global Options:
+    Fixed Frame: op/world
+    Background Color: 48; 48; 48
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 0.2
+    - Class: rviz_default_plugins/RobotModel
+      Name: Robot remoto
+      Enabled: true
+      TF Prefix: op
+      Description Source: Topic
+      Description Topic:
+        Value: /op/robot_description
+        Durability Policy: Transient Local
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Entorno, consigna y fuerza
+      Enabled: true
+      Topic:
+        Value: /op/markers
+    - Class: rviz_default_plugins/Axes
+      Name: Extremo
+      Enabled: true
+      Reference Frame: op/end_effector_link
+      Length: 0.1
+      Radius: 0.005
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 2.0
+      Pitch: 0.55
+      Yaw: 3.14
+      Focal Point: {X: 0.4, Y: 0.0, Z: 0.3}
+Window Geometry:
+  Width: 1000
+  Height: 800

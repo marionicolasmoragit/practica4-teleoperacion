@@ -1,0 +1,4 @@
+omni_operator_node:
+  ros__parameters:
+    axis_matrix: [0.0, 0.0, -1.0, -1.0, 0.0, 0.0, 0.0, 1.0, 0.0]
+    pen_axis: [0.0, 0.0, -1.0]
