@@ -50,6 +50,6 @@ def generate_launch_description():
         DeclareLaunchArgument('driver_config', default_value='',
                               description='JSON opcional de sawSensablePhantom'),
         DeclareLaunchArgument('gui', default_value='true'),
-        DeclareLaunchArgument('rviz', default_value='true'),
+        DeclareLaunchArgument('rviz', default_value='false'),
         DeclareLaunchArgument('axes_file', default_value=AXES_FILE),
         OpaqueFunction(function=setup)])
