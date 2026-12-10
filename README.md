@@ -38,7 +38,7 @@ Una sola vez por PC. Después basta con el [arranque rápido](#arranque-rápido)
 **1. Instalar Docker y Git** (Ubuntu):
 
 ```bash
-sudo apt install docker.io docker-compose-v2 git gh
+sudo apt install docker.io docker-compose-v2 git
 sudo usermod -aG docker $USER      # usar docker sin sudo; cerrar sesión y volver a entrar
 ```
 
@@ -49,13 +49,15 @@ docker load -i kinova-phantom.tar
 docker images                      # debe aparecer kinova-phantom
 ```
 
-**3. Descargar el repositorio.** Es privado: primero iniciar sesión en GitHub con una cuenta con acceso.
+**3. Descargar el repositorio** (es público, no hace falta cuenta):
 
 ```bash
-gh auth login --hostname github.com --git-protocol https --web
 mkdir -p ~/Teleoperacion && cd ~/Teleoperacion
-gh repo clone marionicolasmoragit/practica4-teleoperacion Practica4
+git clone https://github.com/marionicolasmoragit/practica4-teleoperacion.git Practica4
 ```
+
+Para subir cambios desde ese PC sí hace falta iniciar sesión con una cuenta con permiso de escritura
+(`gh auth login`).
 
 **4. Crear el contenedor.** Si el PC ya tiene el `docker-compose.yml` de la asignatura, basta con que
 `volumes` incluya la carpeta del paso 3. Si no, crear un `docker-compose.yml` en `~/Teleoperacion`:
