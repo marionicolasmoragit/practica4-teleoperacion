@@ -47,8 +47,8 @@ source install/setup.bash        # en cada terminal nueva
 
    | | 3. Robot | 4. Operador |
    |---|---|---|
-   | Solo RViz (opción 2) | `ros2 launch kinova_teleop robot.launch.py headless:=true` | `ros2 launch kinova_teleop operator.launch.py` |
-   | Solo Gazebo (opción 1) | `ros2 launch kinova_teleop robot.launch.py` | `ros2 launch kinova_teleop operator.launch.py rviz:=false` |
+   | Solo RViz (opción 2) | `ros2 launch kinova_teleop robot.launch.py headless:=true` | `ros2 launch kinova_teleop operator.launch.py rviz:=true` |
+   | Solo Gazebo (opción 1) | `ros2 launch kinova_teleop robot.launch.py` | `ros2 launch kinova_teleop operator.launch.py` |
 
 5. Esperar al mensaje `Tara del sensor … Listo` y a que la interfaz salga de «Sin comunicación».
 

@@ -18,7 +18,7 @@ Desde esta carpeta, en el PC (fuera del contenedor). Cada orden en su propia ter
 
 ```bash
 ./teleop.sh robot               # lado del robot (Gazebo); sin ventana: ./teleop.sh robot sin-ventana
-./teleop.sh operador            # lado del operador (Omni, interfaz y RViz); sin RViz: rviz:=false
+./teleop.sh operador            # lado del operador (Omni e interfaz); con RViz: ./teleop.sh operador rviz:=true
 ./teleop.sh                     # terminal libre en el contenedor, ya preparada
 ```
 
